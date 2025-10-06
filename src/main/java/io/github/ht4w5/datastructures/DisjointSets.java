@@ -5,7 +5,7 @@ package io.github.ht4w5.datastructures;
  */
 public class DisjointSets {
     // Public interface
-    public DisjointSets() {}
+    public DisjointSets(int n) {}
 
     public void connect(int a, int b) {}
 
