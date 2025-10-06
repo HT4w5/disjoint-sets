@@ -1,6 +1,8 @@
 package io.github.ht4w5.datastructures;
 
 import java.util.Arrays;
+import java.util.List;
+import java.util.LinkedList;
 
 /**
  * The disjoint sets datastructure.
@@ -39,8 +41,14 @@ public class DisjointSets {
 
     // Private methods
     private int findRoot(int idx) {
+        List<Integer> nodesToBeCompressed = new LinkedList<>();
         while (parents_[idx] >= 0) {
+            nodesToBeCompressed.addLast(idx);
             idx = parents_[idx];
+        }
+
+        for (int node : nodesToBeCompressed) {
+            parents_[node] = idx;
         }
         return idx;
     }
