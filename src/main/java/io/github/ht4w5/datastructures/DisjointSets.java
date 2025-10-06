@@ -17,7 +17,17 @@ public class DisjointSets {
         int aRoot = findRoot(a);
         int bRoot = findRoot(b);
 
-        parents_[bRoot] = aRoot;
+        // Link root of smaller tree to larger tree
+        int aTreeWeight = -parents_[aRoot];
+        int bTreeWeight = -parents_[bRoot];
+
+        if (aTreeWeight > bTreeWeight) {
+            parents_[aRoot] += parents_[bRoot];
+            parents_[bRoot] = aRoot;
+        } else {
+            parents_[bRoot] += parents_[aRoot];
+            parents_[aRoot] = bRoot;
+        }
     }
 
     public boolean isConnected(int a, int b) {
@@ -29,7 +39,7 @@ public class DisjointSets {
 
     // Private methods
     private int findRoot(int idx) {
-        while(parents_[idx] >= 0) {
+        while (parents_[idx] >= 0) {
             idx = parents_[idx];
         }
         return idx;
