@@ -36,6 +36,6 @@ public class MyAdjacencyMatrixDirectedGraph implements MyGraph {
     }
 
     // Private members
-    private boolean[][] adjMat_;
+    private final boolean[][] adjMat_;
     private final int numVertices_;
 }
