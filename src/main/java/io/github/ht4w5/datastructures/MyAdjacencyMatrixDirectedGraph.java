@@ -30,6 +30,10 @@ public class MyAdjacencyMatrixDirectedGraph implements MyGraph {
         return result;
     }
 
+    public int size() {
+        return numVertices_;
+    }
+
     public MyAdjacencyMatrixDirectedGraph(int v) {
         adjMat_ = new boolean[v][v];
         numVertices_ = v;

@@ -31,6 +31,10 @@ public class MyAdjacencyMatrixUndirectedGraph implements MyGraph {
         return result;
     }
 
+    public int size() {
+        return numVertices_;
+    }
+
     public MyAdjacencyMatrixUndirectedGraph(int v) {
         adjMat_ = new boolean[v][v];
         numVertices_ = v;

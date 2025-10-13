@@ -16,4 +16,6 @@ public interface MyGraph {
      * @return Iterable
      */
     public Iterable<Integer> adj(int v);
+
+    public int size();
 }
