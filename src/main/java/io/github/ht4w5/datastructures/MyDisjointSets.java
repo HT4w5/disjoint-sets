@@ -7,9 +7,9 @@ import java.util.LinkedList;
 /**
  * The disjoint sets datastructure.
  */
-public class DisjointSets {
+public class MyDisjointSets {
     // Public interface
-    public DisjointSets(int n) {
+    public MyDisjointSets(int n) {
         parents_ = new int[n];
         // Populate parents array
         Arrays.fill(parents_, -1);

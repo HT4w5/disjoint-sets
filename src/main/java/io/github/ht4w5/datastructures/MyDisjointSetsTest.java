@@ -4,10 +4,10 @@ import org.testng.annotations.Test;
 
 import static org.testng.Assert.*;
 
-public class DisjointSetsTest {
+public class MyDisjointSetsTest {
     @Test
     public void simpleDSTest() {
-        var ds = new DisjointSets(3);
+        var ds = new MyDisjointSets(3);
         // No connected nodes yet
         assertFalse(ds.isConnected(0, 1));
         assertFalse(ds.isConnected(1, 2));
@@ -33,7 +33,7 @@ public class DisjointSetsTest {
         // 3-5
         // 6
 
-        var ds = new DisjointSets(7);
+        var ds = new MyDisjointSets(7);
 
         ds.connect(0, 1);
         ds.connect(1, 2);
@@ -92,7 +92,7 @@ public class DisjointSetsTest {
     public void multiLayerSingleTreeDSTest() {
 
 
-        var ds = new DisjointSets(16);
+        var ds = new MyDisjointSets(16);
 
         ds.connect(1, 0);
         ds.connect(0, 2);
@@ -151,7 +151,7 @@ public class DisjointSetsTest {
     public void multiLayerDoubleTreeDSTest() {
 
 
-        var ds = new DisjointSets(16);
+        var ds = new MyDisjointSets(16);
 
         ds.connect(0, 2);
         ds.connect(0, 3);
